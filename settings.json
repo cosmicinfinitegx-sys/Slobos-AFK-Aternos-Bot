@@ -1,13 +1,13 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "67",
+    "username": "cosmicalsmp1738bot",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "crazylaura.aternos.me:54865",
-    "port": 54865,
+    "ip": "cosmicalsmp1738.aternos.me:21494",
+    "port": 21494,
     "version": "",
     "try-creative": false
   },
